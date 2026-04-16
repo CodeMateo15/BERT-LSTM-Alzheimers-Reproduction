@@ -1,0 +1,9 @@
+torch>=2.0
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+bed-reader
+pandas
+codecarbon
